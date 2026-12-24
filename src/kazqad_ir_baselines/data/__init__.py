@@ -1,0 +1,1 @@
+"""KazQAD collection conversion tools."""
